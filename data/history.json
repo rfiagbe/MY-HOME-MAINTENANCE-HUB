@@ -1032,6 +1032,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-07T12:57:10.144Z"
+    },
+    {
+      "id": "mxd9yyg77p5wap",
+      "taskId": "samsung-micro-interior",
+      "title": "Clean microwave interior and turntable",
+      "category": "Kitchen",
+      "date": "2026-12-07",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-07T12:57:14.983Z"
     }
   ]
 }
