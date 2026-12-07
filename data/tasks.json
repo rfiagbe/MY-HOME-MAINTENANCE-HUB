@@ -909,12 +909,12 @@
       ],
       "source": "Standard dishwasher manufacturer guidance.",
       "requires": "dishwasher",
-      "nextDue": "2026-12-04",
-      "lastCompleted": "2026-11-04",
+      "nextDue": "2027-01-06",
+      "lastCompleted": "2026-12-07",
       "enabled": true,
       "notes": "",
-      "timesCompleted": 2,
-      "updatedAt": "2026-11-05T03:43:03.160Z"
+      "timesCompleted": 3,
+      "updatedAt": "2026-12-07T12:57:22.953Z"
     },
     {
       "id": "lawn-fertilize",
