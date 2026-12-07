@@ -730,12 +730,12 @@
       ],
       "source": "Florida HVAC standard practice: monthly vinegar flush to prevent biological slime clogs.",
       "requires": null,
-      "nextDue": "2026-12-01",
-      "lastCompleted": "2026-11-01",
+      "nextDue": "2027-01-06",
+      "lastCompleted": "2026-12-07",
       "enabled": true,
       "notes": "",
-      "timesCompleted": 2,
-      "updatedAt": "2026-11-01T13:44:13.044Z"
+      "timesCompleted": 3,
+      "updatedAt": "2026-12-07T12:57:31.508Z"
     },
     {
       "id": "lg-washer-tubclean",
