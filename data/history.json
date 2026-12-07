@@ -1080,6 +1080,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-07T12:57:31.509Z"
+    },
+    {
+      "id": "mxda07t98gpnjy",
+      "taskId": "hvac-filter",
+      "title": "Replace HVAC air filter",
+      "category": "HVAC",
+      "date": "2026-12-07",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-07T12:58:13.773Z"
     }
   ]
 }
