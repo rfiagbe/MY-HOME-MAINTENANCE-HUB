@@ -1128,6 +1128,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-15T13:25:42.064Z"
+    },
+    {
+      "id": "mxoqifbokqmm6i",
+      "taskId": "garage-door-safety",
+      "title": "Test garage door auto-reverse safety",
+      "category": "Electrical & Safety",
+      "date": "2026-12-15",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-15T13:25:45.108Z"
     }
   ]
 }
