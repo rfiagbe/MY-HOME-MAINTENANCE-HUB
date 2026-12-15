@@ -818,12 +818,12 @@
       ],
       "source": "NFPA / manufacturer standard: test smoke alarms monthly.",
       "requires": null,
-      "nextDue": "2026-12-08",
-      "lastCompleted": "2026-11-08",
+      "nextDue": "2027-01-14",
+      "lastCompleted": "2026-12-15",
       "enabled": true,
       "notes": "",
-      "timesCompleted": 2,
-      "updatedAt": "2026-11-08T17:57:39.019Z"
+      "timesCompleted": 3,
+      "updatedAt": "2026-12-15T13:25:42.064Z"
     },
     {
       "id": "gas-co-detectors",
