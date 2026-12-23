@@ -236,12 +236,12 @@
       ],
       "source": "LG dryer maintenance: clean the lint trap before or after each load.",
       "requires": null,
-      "nextDue": "2026-12-22",
-      "lastCompleted": "2026-12-15",
+      "nextDue": "2026-12-29",
+      "lastCompleted": "2026-12-22",
       "enabled": true,
       "notes": "",
-      "timesCompleted": 12,
-      "updatedAt": "2026-12-15T13:25:36.221Z"
+      "timesCompleted": 13,
+      "updatedAt": "2026-12-23T02:17:57.257Z"
     },
     {
       "id": "softener-salt",
