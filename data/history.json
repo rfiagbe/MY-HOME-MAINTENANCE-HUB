@@ -1212,6 +1212,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:18:39.326Z"
+    },
+    {
+      "id": "mxzi7he7z6eti7",
+      "taskId": "int-humidity",
+      "title": "Check indoor humidity levels",
+      "category": "Interior",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:45.583Z"
     }
   ]
 }
