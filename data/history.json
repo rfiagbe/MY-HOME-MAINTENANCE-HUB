@@ -1152,6 +1152,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:17:57.258Z"
+    },
+    {
+      "id": "mxzi6lbulimvlv",
+      "taskId": "samsung-micro-grease",
+      "title": "Clean Samsung microwave grease filter",
+      "category": "Kitchen",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:04.026Z"
     }
   ]
 }
