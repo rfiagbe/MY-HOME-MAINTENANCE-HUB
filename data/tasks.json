@@ -179,12 +179,12 @@
       ],
       "source": "LG: wipe away visible water from drum, gasket and door glass; leave door open to reduce odor.",
       "requires": null,
-      "nextDue": "2026-12-22",
-      "lastCompleted": "2026-12-15",
+      "nextDue": "2026-12-29",
+      "lastCompleted": "2026-12-22",
       "enabled": true,
       "notes": "Washer door cleaned ",
-      "timesCompleted": 12,
-      "updatedAt": "2026-12-15T13:25:31.128Z"
+      "timesCompleted": 13,
+      "updatedAt": "2026-12-23T02:18:21.818Z"
     },
     {
       "id": "garage-door-safety",
