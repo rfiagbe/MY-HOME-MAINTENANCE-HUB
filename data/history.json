@@ -1224,6 +1224,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:18:45.583Z"
+    },
+    {
+      "id": "mxzi7mvlcdf9m3",
+      "taskId": "lg-washer-dispenser",
+      "title": "Clean washer detergent dispenser drawer",
+      "category": "Laundry",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:52.689Z"
     }
   ]
 }
