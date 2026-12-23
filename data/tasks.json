@@ -1167,12 +1167,12 @@
       ],
       "source": "Florida humidity/mold management guidance (target 45-55% RH).",
       "requires": null,
-      "nextDue": "2026-12-17",
-      "lastCompleted": "2026-10-18",
+      "nextDue": "2027-02-20",
+      "lastCompleted": "2026-12-22",
       "enabled": true,
       "notes": "",
-      "timesCompleted": 1,
-      "updatedAt": "2026-10-18T17:58:52.045Z"
+      "timesCompleted": 2,
+      "updatedAt": "2026-12-23T02:18:45.583Z"
     },
     {
       "id": "hvac-tuneup-fall",
