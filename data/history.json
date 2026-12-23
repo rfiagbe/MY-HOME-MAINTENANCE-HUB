@@ -1200,6 +1200,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:18:28.826Z"
+    },
+    {
+      "id": "mxzi7ckef1os1k",
+      "taskId": "lg-washer-tubclean",
+      "title": "Run LG washer Tub Clean cycle",
+      "category": "Laundry",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:39.326Z"
     }
   ]
 }
