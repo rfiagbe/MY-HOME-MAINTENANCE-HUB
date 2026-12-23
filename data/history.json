@@ -1140,6 +1140,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-15T13:25:45.108Z"
+    },
+    {
+      "id": "mxzi6g3tuufybe",
+      "taskId": "lg-dryer-lint",
+      "title": "Clean dryer lint trap",
+      "category": "Laundry",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:17:57.258Z"
     }
   ]
 }
