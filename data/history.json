@@ -1176,6 +1176,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:18:16.712Z"
+    },
+    {
+      "id": "mxzi6z22lugbzi",
+      "taskId": "lg-washer-gasket-wipe",
+      "title": "Wipe washer door gasket dry",
+      "category": "Laundry",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:21.818Z"
     }
   ]
 }
