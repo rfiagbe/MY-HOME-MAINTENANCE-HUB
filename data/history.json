@@ -1164,6 +1164,18 @@
       "notes": "",
       "type": "completed",
       "loggedAt": "2026-12-23T02:18:04.026Z"
+    },
+    {
+      "id": "mxzi6v48p266ya",
+      "taskId": "lg-dryer-sensor",
+      "title": "Wipe dryer moisture sensor strips",
+      "category": "Laundry",
+      "date": "2026-12-22",
+      "cost": 0,
+      "by": "me",
+      "notes": "",
+      "type": "completed",
+      "loggedAt": "2026-12-23T02:18:16.712Z"
     }
   ]
 }
